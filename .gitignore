@@ -1,0 +1,11 @@
+backend/target/
+*.class
+*.jar
+*.war
+
+.idea/
+*.iml
+.vscode/
+
+*.log
+.env
